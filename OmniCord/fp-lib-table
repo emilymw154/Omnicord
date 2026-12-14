@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ESP32-S3-Wroom-1U") (type "KiCad") (uri "C:/Users/emily/OneDrive/Documents/04 - Omnicord/OmniCord_LIB/ESP32-S3-Wroom-1U.pretty") (options "") (descr ""))
+)
